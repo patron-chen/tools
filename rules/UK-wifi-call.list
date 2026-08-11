@@ -13,6 +13,8 @@ DOMAIN, vfgb.idemia.io
 IP-CIDR, 46.68.0.0/17,no-resolve
 # Giffgaff
 IP-CIDR, 87.194.0.0/16,no-resolve
+AND,((DOMAIN-SUFFIX,courier2.push.apple.com),(PROTOCOL,UDP),(DST-PORT,500))
+AND,((DOMAIN-SUFFIX,courier2.push.apple.com),(PROTOCOL,UDP),(DST-PORT,4500))
 # CTE
 DOMAIN-SUFFIX, ct.ee.co.uk
 IP-CIDR, 31.94.0.0/16,no-resolve
