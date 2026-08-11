@@ -22,6 +22,16 @@
         "87.194.0.0/16",
         "31.94.0.0/16"
       ]
+    },
+    {
+      "network": "udp",
+      "domain_suffix": [
+        "courier2.push.apple.com"
+      ],
+      "port": [
+        500,
+        4500
+      ]
     }
   ]
 }
