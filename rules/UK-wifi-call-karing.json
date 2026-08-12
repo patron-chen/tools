@@ -25,9 +25,6 @@
     },
     {
       "network": "udp",
-      "domain_suffix": [
-        "courier2.push.apple.com"
-      ],
       "port": [
         500,
         4500
