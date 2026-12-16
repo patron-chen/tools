@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "gs-loc.apple.com",
+        "gs-loc-cn.apple.com"
+      ],
+      "domain_keyword": [
+        "gs-loc"
+      ]
+    }
+  ]
+}
